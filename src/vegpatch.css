@@ -1,0 +1,111 @@
+.im-fell-dw-pica-regular {
+  font-family: 'IM Fell DW Pica', serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.im-fell-dw-pica-regular-italic {
+  font-family: 'IM Fell DW Pica', serif;
+  font-weight: 400;
+  font-style: italic;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  padding-bottom: 60px;
+}
+#wrapper {
+  max-width: 900px;
+  margin: auto;
+}
+#header {
+  font-family: 'IM Fell DW Pica', serif;
+  font-size: 50px;
+  padding: 20px 0px 10px 0px;
+  color: rgb(102, 51, 0);
+}
+#nav {
+  display: flex;
+  border-bottom: 1px solid rgb(214, 214, 214);
+}
+.navlink {
+  font-family: 'IM Fell DW Pica', serif;
+  text-transform: uppercase;
+  color: grey;
+  font-size: 15px;
+  cursor: pointer;
+  text-align: center;
+}
+.box-link {
+  padding: 10px 0px;
+  display: block;
+}
+.sublink {
+  color: grey;
+  font-size: 13px;
+  cursor: pointer;
+  text-transform: none;
+  font-family: Tahoma, sans-serif;
+}
+.sublink:hover {
+  background-color: rgb(240, 240, 240);
+}
+#nav > * {
+  flex-grow: 1;
+}
+.navlink:hover {
+  background-color: rgb(240, 240, 240);
+}
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  text-align: left;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+p {
+  font-family: Tahoma, sans-serif;
+  font-size: 14px;
+  padding: 10px;
+  color: rgb(102, 51, 0);
+}
+h1 {
+  padding: 10px;
+  font-family: 'IM Fell DW Pica', serif;
+  color: rgb(102, 51, 0);
+}
+h2 {
+  padding: 10px;
+  font-family: 'IM Fell DW Pica', serif;
+  color: rgb(102, 51, 0);
+}
+a {
+  text-decoration: none;
+
+  color: grey;
+}
+.video {
+  width: 900px;
+  height: 536px;
+  padding: 20px 0px;
+}
+.p-link {
+  color: rgb(204, 102, 0);
+  text-decoration: underline;
+}
+.bandcamp-embed {
+  padding-right: 10px;
+  padding-bottom: 10px;
+}
