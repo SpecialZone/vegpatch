@@ -13,6 +13,16 @@ const navlinks = [
       { text: 'Other Videos', route: '/videos/other' },
     ],
   },
+  {
+    text: 'Writings',
+    route: '',
+    children: [
+      { text: 'Stories', route: '/writings/stories' },
+      { text: 'Poems', route: '/writings/poems' },
+      { text: 'Quotations', route: '/writings/quotations' },
+      // { text: 'Blog', route: '' },
+    ],
+  },
   { text: 'Music', route: '/music' },
   // {
   //   text: 'Images',
@@ -31,16 +41,6 @@ const navlinks = [
   //     { text: 'Creativism', route: '' },
   //     { text: 'Other Photos', route: '' },
   //     { text: 'Pics with Words', route: '' },
-  //   ],
-  // },
-  // {
-  //   text: 'Writings',
-  //   route: '',
-  //   children: [
-  //     { text: 'Stories', route: '' },
-  //     { text: 'Poems', route: '' },
-  //     { text: 'Quotations', route: '' },
-  //     { text: 'Blog', route: '' },
   //   ],
   // },
   // {
